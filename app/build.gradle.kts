@@ -84,7 +84,3 @@ dependencies {
 
     implementation ("androidx.lifecycle:lifecycle-runtime-compose:2.6.1")
 }
-
-tasks.named("preBuild") {
-    dependsOn(rootProject.tasks.named("startApi"))
-}
